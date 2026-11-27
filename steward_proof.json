@@ -1,0 +1,11 @@
+{
+  "project": "SolarCanopyGrid",
+  "network": "GenLayer Studio Dev",
+  "chain_id": 61997,
+  "contract_address": "0xE9Da2A3A897A42609FA6Cc56520c3BAE7ecB87e6",
+  "studio_import_url": "https://studio-dev.genlayer.com/?import-contract=0xE9Da2A3A897A42609FA6Cc56520c3BAE7ecB87e6",
+  "explorer_url": "https://explorer-studio-dev.genlayer.com/address/0xE9Da2A3A897A42609FA6Cc56520c3BAE7ecB87e6",
+  "contract_file": "contracts/SolarCanopyGrid.py",
+  "contract_sha256": "e25b370799dc011004cca8740263e84668b67cdcefb775ddffc52dae0d83bc22",
+  "contract_bytes": 11863
+}

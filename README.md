@@ -4,6 +4,13 @@
 
 `SolarCanopyGrid` fetches authoritative NYC building footprint polygons (`MultiPolygon` GeoJSON) by Building Identification Number (`BIN`), validates simple polygon topology in fixed-point integer arithmetic (`10^12` micro-degrees), rasterizes strictly interior cells on an `8 x 8` grid, and solves an exact dynamic-programming partition minimizing panel count and perimeter.
 
+## Live Deployment (GenLayer Studio Dev — Chain ID 61997)
+
+- **Contract Address:** `0xE9Da2A3A897A42609FA6Cc56520c3BAE7ecB87e6`
+- **GenLayer Studio Dev:** [Import Contract](https://studio-dev.genlayer.com/?import-contract=0xE9Da2A3A897A42609FA6Cc56520c3BAE7ecB87e6)
+- **Explorer:** [View on Explorer](https://explorer-studio-dev.genlayer.com/address/0xE9Da2A3A897A42609FA6Cc56520c3BAE7ecB87e6)
+- **Contract SHA-256:** `e25b370799dc011004cca8740263e84668b67cdcefb775ddffc52dae0d83bc22`
+
 ## Architecture & Pipeline
 
 1. **Authoritative Footprint Retrieval (`register_building_canopy`)**
